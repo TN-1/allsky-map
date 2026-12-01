@@ -2,7 +2,7 @@ uvicorn==0.54.0
 fastapi==0.165.0
 pydantic==2.14.4
 sqlalchemy==2.1.9
-httpx==0.28.1
+httpx==0.29.0
 websockets==17.4
 Pillow>=13.0.0,<14.0
 opentelemetry-sdk>=1.45.2,<2.0
